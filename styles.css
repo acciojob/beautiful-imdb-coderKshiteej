@@ -1,2 +1,32 @@
 
-/* Your CSS Code here. */
+/* Your CSS Code here. */body {
+  margin: 0;
+  padding: 0;
+  background-color: #1c1c1c;
+  font-family: Arial, sans-serif;
+  color: #f0f0f0;
+}
+
+.movie-container {
+  position: relative;
+  text-align: center;
+  padding: 50px 20px;
+}
+
+.moviePic {
+  height: 400px;
+  width: 270px;
+  opacity: 0.95;
+  border-radius: 10px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.6);
+}
+
+.movieDetail {
+  position: relative;
+  top: 30px;
+  width: 80%;
+  margin: 0 auto;
+  text-align: center;
+  font-size: 18px;
+  line-height: 1.6;
+}
